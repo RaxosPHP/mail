@@ -8,7 +8,7 @@
 
 Compose mail with typed addresses and send it through SMTP, Mailgun or Postmark.
 
-[Documentation](https://raxos.dev/mail/) | [Packagist](https://packagist.org/packages/raxos/mail) | [Raxos](https://github.com/basmilius/raxos)
+[Documentation](https://raxos.dev/mail/) | [Packagist](https://packagist.org/packages/raxos/mail) | [Raxos](https://github.com/RaxosPHP/workspace)
 
 - Shared mail, sender, recipient and attachment objects.
 - Interchangeable adapters through `MailerInterface`.
@@ -63,13 +63,13 @@ Pass a configured `SMTP`, `Mailgun` or `Postmark` adapter to `sendWelcome()`. Pr
 Run this library's Pest suite from the Raxos workspace:
 
 ```sh
-git clone --recurse-submodules https://github.com/basmilius/raxos.git
+git clone --recurse-submodules https://github.com/RaxosPHP/workspace.git
 cd raxos
 composer install
 vendor/bin/pest --testsuite=mail
 ```
 
-See [Testing Raxos](https://github.com/basmilius/raxos/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
+See [Testing Raxos](https://github.com/RaxosPHP/workspace/blob/main/TESTING.md) for PHP extensions, integration services and coverage commands. The library's [Tests workflow](.github/workflows/tests.yml) also runs in GitHub Actions.
 
 ## License
 
